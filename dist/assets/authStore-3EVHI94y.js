@@ -1,0 +1,1 @@
+import{v as l,w as u}from"./index-C0PXmZNi.js";const a=l()(u(e=>({accessToken:null,refreshToken:null,user:null,setSession:(s,n,r)=>e({accessToken:s,refreshToken:n,user:r}),setUser:s=>e({user:s}),clearSession:()=>e({accessToken:null,refreshToken:null,user:null})}),{name:"rentsafe-auth"}));export{a as u};
